@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #222;
+}
+
+.cards{
+    display: flex;
+    background-color: #111;
+    color: white;
+    height: 250px;
+    width: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.cards p{
+    cursor: pointer;
+    height: 100%;
+    flex: 1;
+    overflow: hidden;
+    border-radius: 2px ;
+    transition: all .5s;
+    background-color: #212121;
+    border: 2px solid #5ac3ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cards p span{
+    min-width: 13em;
+    transform: rotate(-90deg);
+    text-align: center;
+    transition: all .5s;
+}
+
+.cards p:hover{
+    flex: 4;
+    background-color: #5ac3ff;
+}
+
+.cards p:hover span{
+    transform: rotate(0deg);
+}
